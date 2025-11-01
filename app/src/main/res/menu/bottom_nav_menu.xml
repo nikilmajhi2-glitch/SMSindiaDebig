@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_sms" android:title="SMS"/>
+    <item android:id="@+id/nav_task" android:title="Tasks"/>
+    <item android:id="@+id/nav_profile" android:title="Profile"/>
+</menu>
